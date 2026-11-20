@@ -42,7 +42,9 @@ PAIRS = [
 # Unpaired files still tracked for line-count/baseline reports.
 SOLO_FILES = [
     "docs/develop_document/UPDATE.md",
+    "docs/develop_document/00_index.md",
     "skills/fm-dev-process/references/cheatsheet-rules.md",
+    "skills/fm-dev-process/references/templates.md",
 ]
 
 LINK_RE = re.compile(r"\]\(([^)]+)\)")
