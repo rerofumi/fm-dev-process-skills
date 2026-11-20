@@ -30,6 +30,10 @@
 | **25（指摘レベルと判断ゲート）** | 指摘レベルと対応モード、要求の曖昧さ・矛盾を扱う手順、および判断を委任された場合の記録と制約を整備。 |
 | **26（受入照合・環境宣言・任意スクリプト）** | 受け入れ時の対象設計・要求・証跡・環境の照合規則と記録形式を整備。同一性確認ツールを任意の補助手段として追加し、機械照合の限界を明記。 |
 | **27（計画前提・失効遷移・ready根拠）** | 変更境界の技術前提抽出とcheatsheet適用確認、状態依存設計の失効条件、代表シナリオと独立反例レビュー、およびready返却時の作業別開始根拠の対応付けを整備。 |
+| **28（実装ループ見直し）** | 受入・設計／レビュー・反復／完了処理のフィニッシュラインを肯定形で整備。受入は30の受入条件・元指示・既存仕様で独立判定し、pass／承認済みEXの完了経路とhuman-pending／unverified等の停止経路（理由・再開条件を記録してneeds_input／blocked／replan_required）を分離。設計は30の受入条件への具体的な確認手順と防御機構の採否観点（合意動作・既存機構で足りない理由・実行予算）を記述。反復上限は元のゴールに対して初回計画時に一度定め（既定: REQごと累積3回／RPゴール全体2回・リセットなし）、次の反復の開始可否にのみ適用。40／90雛形とREQ表ヘッダ（10列）を整合し、非ペア文書（00_index・templates）をcheckerの計測対象へ追加。 |
+| **29（反転クリーンアップ第1バッチ）** | 蓄積禁止文の肯定形反転（独立トラック・バッチ制）。workflow-contract23・document-roles2・implement6・acceptance2・reviewer1の計34文を反転し、安全・誠実・権限系は否定形のまま保持（未確認保証・デバッグ緑の独立性2文・判定語彙ロンダリングの4文は反転候補から残すへ再分類）。対応表・確認ケースは案件フォルダ `HermesWorks/working/fm-dev-loop-fix/batch1_inversion_map.md`。 |
+| **30（反転クリーンアップ第2バッチ）** | 残反転候補52文の処理（独立トラック）。47文を肯定形へ反転・畳み込み（document-roles13・plan7・taskplanner5・implement4・process3・requirement3・reviewer3・architect2・develop2・tester2・release1・acceptance1・cheatsheet1）、ズル防止・独立性・権限系の5文（未実施の完了記載・自己修正での受け入れ維持・自己pass確定・デバッグ緑・取り下げ達成計上/ID再利用）は残すへ再分類し否定形保持。同一行整合の未収録4文も反転。安全・誠実・権限系は否定形のまま保持。対応表・確認ケースは案件フォルダ `HermesWorks/working/fm-dev-loop-fix/batch2_inversion_map.md`。 |
+| **31（PR #2 レビュー反映）** | `00_documents.md`（`document-roles.md`）の「現在の進行」表へ反復累積カウント行を追加して `templates.md` と整合。`templates.md`・`worklog-rules.md`・`00_documents.md`（91節）の未反転の非安全系禁止文を肯定形へ整理し、`worklog-rules.md` を `check_mirror.py` の計測対象へ追加。`fm-dev-plan.md` 本文へ初回計画時の反復上限記録を明記し、`00_common.md`（`workflow-contract.md`）の指摘対応モード・反復上限段落の重複解消と段落分離、および残存言い換え否定文を整理。 |
 
 ## 配布用スキルのレビュー後の更新
 
