@@ -32,6 +32,8 @@ ROLES = [
 PAIRS = [
     ("docs/develop_document/00_common.md",
      "skills/fm-dev-process/references/workflow-contract.md"),
+    ("docs/develop_document/00_lv3_common.md",
+     "skills/fm-dev-process/references/lv3-contract.md"),
     ("docs/develop_document/00_documents.md",
      "skills/fm-dev-process/references/document-roles.md"),
 ] + [
@@ -62,6 +64,8 @@ def canonical_target(target: str) -> str:
     base = t.split("/")[-1].lower()
     if base in ("00_common.md", "workflow-contract.md"):
         return "@contract"
+    if base in ("00_lv3_common.md", "lv3-contract.md"):
+        return "@lv3contract"
     if base in ("00_documents.md", "document-roles.md"):
         return "@documents"
     m = re.fullmatch(r"fm-dev-([a-z]+)\.md", base)

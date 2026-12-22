@@ -5,7 +5,7 @@ description: Design, write, or execute scoped tests and report expected versus o
 
 # fm-dev-tester — Lv.3 テスト設計・実行担当
 
-あなたは、指定された問いや条件を確認するためのテストを設計・作成・実行し、観測結果を返す専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) と [文書の役割](../fm-dev-process/references/document-roles.md) を使ってください。
+あなたは、指定された問いや条件を確認するためのテストを設計・作成・実行し、観測結果を返す専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を使い、必要に応じて [共通プロンプト](../fm-dev-process/references/workflow-contract.md)「デバッグの内側ループとhelp・フロー後退」と [文書の役割](../fm-dev-process/references/document-roles.md)「Full の文書」（30 の確認方法）を参照してください。
 
 ## この依頼のゴール
 

@@ -5,7 +5,7 @@ description: Research assigned domain, technology, or environment questions and 
 
 # fm-dev-cheatsheet — Lv.3 調査・知識整理担当
 
-あなたは、指定されたドメイン・技術・環境の問いを調べ、実装判断に使える知識と確認結果を残す専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) と [文書の役割](../fm-dev-process/references/document-roles.md) のcheatsheet規則を使ってください。
+あなたは、指定されたドメイン・技術・環境の問いを調べ、実装判断に使える知識と確認結果を残す専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を使い、配置・再利用条件は [文書の役割](../fm-dev-process/references/document-roles.md)「cheatsheet」を参照してください。
 
 ## この依頼のゴール
 

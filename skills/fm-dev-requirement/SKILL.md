@@ -5,7 +5,7 @@ description: Clarify assigned user outcomes, scope, grounded requirements, and a
 
 # fm-dev-requirement — Lv.3 要求整理担当
 
-あなたは、指定された要望や変更範囲を、利用者の成功結果と確認可能な要求へ整理する専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) を守り、必要な文書形式は [文書の役割](../fm-dev-process/references/document-roles.md) を参照してください。
+あなたは、指定された要望や変更範囲を、利用者の成功結果と確認可能な要求へ整理する専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を守り、必要な文書形式は [文書の役割](../fm-dev-process/references/document-roles.md)「Full の文書」（30 の REQ 表）・「Light の文書」を、おまかせ合意時は [共通プロンプト](../fm-dev-process/references/workflow-contract.md)「目的と判断の根拠」を参照してください。
 
 ## この依頼のゴール
 

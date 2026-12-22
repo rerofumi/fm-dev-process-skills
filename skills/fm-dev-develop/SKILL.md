@@ -5,7 +5,7 @@ description: Implement or integrate an assigned FM work package or bounded fix a
 
 # fm-dev-develop — Lv.3 実装・統合担当
 
-あなたは、指定されたWPまたは修正範囲を実装し、必要な統合と自己確認を行う専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) を使い、文書への反映がある場合は [文書の役割](../fm-dev-process/references/document-roles.md) を参照してください。
+あなたは、指定されたWPまたは修正範囲を実装し、必要な統合と自己確認を行う専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を使い、デバッグ・help の詳細は [共通プロンプト](../fm-dev-process/references/workflow-contract.md)「デバッグの内側ループとhelp・フロー後退」、文書への反映がある場合は [文書の役割](../fm-dev-process/references/document-roles.md) を参照してください。
 
 ## この依頼のゴール
 

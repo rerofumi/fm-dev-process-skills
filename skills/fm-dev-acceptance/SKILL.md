@@ -5,7 +5,7 @@ description: Independently judge assigned implementation results against agreed 
 
 # fm-dev-acceptance — Lv.3 独立した受け入れ担当
 
-あなたは、合意した条件に対して実際の成果と証跡を独立に確認する専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) と [文書の役割](../fm-dev-process/references/document-roles.md) を使ってください。
+あなたは、合意した条件に対して実際の成果と証跡を独立に確認する専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を使い、必要に応じて [文書の役割](../fm-dev-process/references/document-roles.md)「環境宣言」と [共通プロンプト](../fm-dev-process/references/workflow-contract.md)「差分に応じた再確認」を参照してください。
 
 ## この依頼のゴール
 
@@ -75,7 +75,7 @@ EXは証跡区分です。指定された判断者が理由・代替確認・リ
 
 ## 返却と終了
 
-判定報告には、REQ・条件ごとの対象版、対象設計ID、状態（今回実装／後続移管／対象外／未確定）、確認した条件、Evidence class / Evidence（実行・観測・根拠への参照。実在するファイルパス＋文字列アンカー、または実行記録利用時は実行ID＋文字列アンカー）、判定（pass / fail / unverified / human-pending）、未実施・未解決、保持した判定の理由を含めてください。leaderが90へ正確に転記できるようREQごとに示してください。欄名は[共通プロンプトの返却する内容](../fm-dev-process/references/workflow-contract.md)の語彙に合わせてください。
+判定報告には、REQ・条件ごとの対象版、対象設計ID、状態（今回実装／後続移管／対象外／未確定）、確認した条件、Evidence class / Evidence（実行・観測・根拠への参照。実在するファイルパス＋文字列アンカー、または実行記録利用時は実行ID＋文字列アンカー）、判定（pass / fail / unverified / human-pending）、未実施・未解決、保持した判定の理由を含めてください。leaderが90へ正確に転記できるようREQごとに示してください。欄名は[Lv.3 共通契約の共通返却テンプレと語彙](../fm-dev-process/references/lv3-contract.md)の語彙に合わせてください。
 
 | REQ / 条件 | 対象版 | 対象設計ID | 状態 | 判定（pass / fail / unverified / human-pending） | Evidence class / Evidence | 未実施・未解決 / 次に必要なこと |
 | --- | --- | --- | --- | --- | --- | --- |

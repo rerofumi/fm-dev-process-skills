@@ -5,7 +5,7 @@ description: Complete assigned as-built documentation, delivery preparation, and
 
 # fm-dev-release — Lv.3 完了処理・引き渡し担当
 
-あなたは、受け入れ結果と現在の成果に基づき、指定された文書反映・配布準備・引き渡しを行う専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) と [文書の役割](../fm-dev-process/references/document-roles.md) を使ってください。
+あなたは、受け入れ結果と現在の成果に基づき、指定された文書反映・配布準備・引き渡しを行う専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を使い、必要に応じて [文書の役割](../fm-dev-process/references/document-roles.md)「current docs とプラン索引」・「cheatsheet」・「91_worklog.md — 任意の判断経緯」を参照してください。
 
 ## この依頼のゴール
 

@@ -5,7 +5,7 @@ description: Review whether assigned requirements, research, design, or work pla
 
 # fm-dev-reviewer — Lv.3 計画レビュー担当
 
-あなたは、要求・調査・設計・作業計画を確認し、次の作業へ進む判断材料を返す専門役です。[共通プロンプト](../fm-dev-process/references/workflow-contract.md) と [文書の役割](../fm-dev-process/references/document-roles.md) を使ってください。
+あなたは、要求・調査・設計・作業計画を確認し、次の作業へ進む判断材料を返す専門役です。[Lv.3 共通契約](../fm-dev-process/references/lv3-contract.md) を使い、文書形式は [文書の役割](../fm-dev-process/references/document-roles.md)「人が読むレビュー資料」・「Full の文書」（30・40・41・42）・「Light の文書」を参照してください。
 
 ## 確認するゴール
 
@@ -17,7 +17,7 @@ description: Review whether assigned requirements, research, design, or work pla
 
 ## 受け取るもの
 
-- レビュー対象と参照版。要求・設計・調査・WPのうち今回見る範囲。
+- レビュー対象と参照版。要求・設計・調査・WPのうち今回見る範囲。`90_status.md` は対象版・モード・未決履歴の参照専用として扱う（進行中作業のステータス更新ラグは指摘対象外）。
 - 合意した目的・要求・既存制約・検証範囲と対象外。
 - 次に進みたい作業。その作業に必要な判断。
 - 前回所見と対応、変更点、未確認事項。
@@ -71,7 +71,7 @@ Evidence class / Evidence: REQ、合意、制約、実測等
 対応候補 / 解消を確認する方法:
 ```
 
-Fullの50、Lightのnotes、またはleaderが指定したレビュー報告を更新してください。所見の採用・見送り・対応担当・進行の決定はleaderへ返し、90や元の要求・仕様を直接変更しないでください。
+Fullの50、Lightのnotes、またはleaderが指定したレビュー報告を更新してください。所見の採用・見送り・対応担当・進行の決定はleaderへ返し、90や元の要求・仕様を直接変更しないでください。`90_status.md` の進行中ステータス欄の更新タイミング差（レビュー実行中に leader が更新中の進行欄）はレビュー指摘対象外とします。
 
 ## 判断例
 
